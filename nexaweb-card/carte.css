@@ -1,7 +1,3 @@
-/* =============================================
-   NexaWeb – Carte de visite (recto / verso)
-   ============================================= */
-
 *,
 *::before,
 *::after {
@@ -25,9 +21,6 @@ body {
     padding: 40px 20px;
 }
 
-/* ============================================
-   MOBILE & TABLETTE : affichage empilé
-   ============================================ */
 .card-scene {
     width: 95vw;
     max-width: 860px;
@@ -52,9 +45,6 @@ body {
         0 0 0 1px rgba(255, 255, 255, 0.06);
 }
 
-/* ============================================
-   DESKTOP (>= 1024px avec souris) : flip 3D au survol
-   ============================================ */
 @media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
 
     .card-scene {
