@@ -14,10 +14,8 @@ logiciel de design — c'était l'exercice.
 | `nexaweb-card/` | Carte de visite reprenant l'identité du site [NexaWeb](https://github.com/Pierre-Dunand-Chatellet/NexaWeb) : recto et verso |
 | `octobre-rose/` | Affiche faite à la demande d'un ami pour Octobre Rose (2025) |
 
-En ligne :
-
-- https://dunandchatellet.fr/design/nexaweb-card/carte.html
-- https://dunandchatellet.fr/design/octobre-rose/octobre-rose.html
+Plus en ligne : pour les voir, télécharger le dépôt et ouvrir `nexaweb-card/carte.html` ou
+`octobre-rose/octobre-rose.html` dans un navigateur.
 
 ## Comment c'est fait
 
